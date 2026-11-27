@@ -7,4 +7,5 @@
 Описание: На странице шесть моделей, краткие описания, ссылки разработчиков, конструктор промптов.
 
 [Макет в Figma](https://www.figma.com/design/dB9cBID3VKQHoLVDwgqtQq/Untitled?node-id=8-12)
+
 [Сайт](https://brewtifulteasl.github.io/AtlasPractice/)
