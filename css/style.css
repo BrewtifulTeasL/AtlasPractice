@@ -267,3 +267,31 @@ button:hover, #numb a:hover {
 #numb a:active, button:active {
   background-color: #bfb9b9ca;
 }
+
+/*  */
+#tests > details {
+  display: block;
+  overflow-x: auto;
+}
+
+article summary {
+  cursor: pointer;
+}
+
+article details p {
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+article details a {
+  color: #65c5ac;
+  text-underline-offset: 3px;
+}
+
+article details a:hover {
+  color: #a3e1cf;
+}
+
+#prompt_result {
+  overflow-wrap: anywhere;
+}

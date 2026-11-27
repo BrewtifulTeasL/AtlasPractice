@@ -1,1 +1,133 @@
- 
+[
+  {
+    "id": 1,
+    "title": "Claude Fable 5.1",
+    "developer": "Anthropic",
+    "description": "Работа с длинными текстами и кодом.",
+    "tags": [
+      "текст",
+      "код",
+      "анализ"
+    ],
+    "access": "Доступ через сервис.",
+    "example": "Например, разобрать длинную статью или найти ошибку в программе.",
+    "image": "assets/images/claude.png",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+    "linktext": "Описание Claude Fable 5.1 от разработчика",
+    "mode": "max",
+    "benchmarksrc": "https://artificialanalysis.ai/models/claude-fable-5-1",
+    "scores": [
+      85.3,
+      60.1
+    ]
+  },
+  {
+    "id": 2,
+    "title": "GPT-6 Astra",
+    "developer": "OpenAI",
+    "description": "Помощь с кодом, разбором файлов и объяснением тем.",
+    "tags": [
+      "код",
+      "анализ",
+      "учёба"
+    ],
+    "access": "Доступ через сервис.",
+    "example": "Например, объяснить учебную тему или разобрать небольшой проект.",
+    "image": "assets/images/openai.png",
+    "link": "https://openai.com/index/gpt-6-astra/",
+    "linktext": "Описание GPT-6 Astra от разработчика",
+    "mode": "max",
+    "benchmarksrc": "https://artificialanalysis.ai/models/gpt-6-astra",
+    "scores": [
+      80.7,
+      63.8
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Gemini 3.8 Flash",
+    "developer": "Google",
+    "description": "Быстрая модель Google для чата и задач с кодом.",
+    "tags": [
+      "текст",
+      "код",
+      "учёба"
+    ],
+    "access": "Доступ через сервис.",
+    "example": "Например, составить план текста или объяснить фрагмент кода.",
+    "image": "assets/images/gemini.png",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+    "linktext": "Описание Gemini 3.8 Flash от разработчика",
+    "mode": "high",
+    "benchmarksrc": "https://artificialanalysis.ai/models/gemini-3-8-flash",
+    "scores": [
+      81.3,
+      33.1
+    ]
+  },
+  {
+    "id": 4,
+    "title": "DeepSeek-V4.1-Flash",
+    "developer": "DeepSeek",
+    "description": "Принимает текст и изображения. Отвечает текстом.",
+    "tags": [
+      "текст",
+      "код",
+      "анализ"
+    ],
+    "access": "Веса доступны.",
+    "example": "Например, разобрать текст и задать вопросы по изображению.",
+    "image": "assets/images/deepseek.png",
+    "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "linktext": "Описание DeepSeek-V4.1-Flash от разработчика",
+    "mode": "max",
+    "benchmarksrc": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+    "scores": [
+      84,
+      19.1
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Qwen3.8-Flash-Next",
+    "developer": "Qwen",
+    "description": "Экспериментальная модель с доступными весами.",
+    "tags": [
+      "код",
+      "анализ"
+    ],
+    "access": "Веса доступны (предварительная версия).",
+    "example": "Например, проверить работу модели на своей задаче с текстом или кодом.",
+    "image": "assets/images/qwen.png",
+    "link": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+    "linktext": "Описание Qwen3.8-Flash-Next от разработчика",
+    "mode": "",
+    "benchmarksrc": "https://artificialanalysis.ai/models/qwen3-8-flash-next",
+    "scores": [
+      79.7,
+      16.3
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Mistral Medium 3.5",
+    "developer": "Mistral AI",
+    "description": "Помощь с кодом, документами и изображениями.",
+    "tags": [
+      "код",
+      "анализ",
+      "учёба"
+    ],
+    "access": "Веса доступны.",
+    "example": "Например, разобрать документ или предложить исправление кода.",
+    "image": "assets/images/mistral.png",
+    "link": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
+    "linktext": "Описание Mistral Medium 3.5 от разработчика",
+    "mode": "",
+    "benchmarksrc": "https://artificialanalysis.ai/models/mistral-medium-3-5",
+    "scores": [
+      69.3,
+      4.7
+    ]
+  }
+]
