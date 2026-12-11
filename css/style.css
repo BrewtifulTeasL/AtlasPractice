@@ -295,3 +295,13 @@ article details a:hover {
 #prompt_result {
   overflow-wrap: anywhere;
 }
+
+/* видимая рамка при переходе по ссылкам, кнопкам и полям с клавиатуры (Tab) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #66c7ad;
+  outline-offset: 4px;
+}
